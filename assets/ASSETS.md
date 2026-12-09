@@ -10,7 +10,11 @@ One photo per campaign, re-cut per channel ratio. Consistency is the rule; each 
 | li_selva_cost_post_1200x628.jpg | LinkedIn page 08:10 | 1200x628 (1.91:1, top-anchored so the head is intact) | same original | CC0 |
 | kitchen_orig_5184x3456.jpg | master | 5184x3456, 3.88 MB | same | CC0 |
 
-Hosts: files.catbox.moe/8wseru.jpg (IG), files.catbox.moe/t7kr2p.jpg (LinkedIn). Buffer asset status: ready for both.
+Hosted on GitHub (public repo `lorenzobelpassi/selva-assets`):
+- IG: https://raw.githubusercontent.com/lorenzobelpassi/selva-assets/main/assets/ig_selva_cost_post_1080x1350.jpg
+- LinkedIn: https://raw.githubusercontent.com/lorenzobelpassi/selva-assets/main/assets/li_selva_cost_post_1200x628.jpg
+
+Publish with `~/.hermes/linkedin_ops/publish_asset.sh <file>` (copies into the clone at `~/.hermes/selva-assets`, commits, pushes, prints the raw URL). Buffer asset status: ready for both.
 
 ## Superseded / rejected
 
